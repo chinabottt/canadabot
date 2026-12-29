@@ -12,7 +12,7 @@ from telethon import TelegramClient, events, Button
 # =========================
 API_ID = 8477522
 API_HASH = "366c19cf69e02cad530261ad81212a85"
-BOT_TOKEN = "9226619453:AAGUnfkIdWxKkEYIwHlszzIHoqp0fT1Qbs4"
+BOT_TOKEN = "9087484731:AAEBBO3yC4rZk1BgLgy7wfi_WpWUWgWFx68"
 
 client = TelegramClient(
     "canada_bot",
